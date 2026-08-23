@@ -1,4 +1,4 @@
-# Customenu
+# LiteMainMenu
 
 **Customenu** est un mod client Fabric pour Minecraft **1.21.1**. Il personnalise le menu principal afin d’orienter les joueurs vers un serveur précis.
 
