@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "customenu",
+  "version": "${version}",
+  "name": "Customenu",
+  "description": "Masque les menus Solo et Multijoueur.",
+  "authors": [
+    "Bala"
+  ],
+  "license": "All Rights Reserved",
+  "environment": "client",
+  "mixins": [
+    "customenu.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
