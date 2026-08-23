@@ -1,6 +1,6 @@
 # LiteMainMenu
 
-**Customenu** est un mod client Fabric pour Minecraft **1.21.1**. Il personnalise le menu principal afin d’orienter les joueurs vers un serveur précis.
+**LiteMainMenu** est un mod client Fabric pour Minecraft **1.21.1**. Il personnalise le menu principal afin d’orienter les joueurs vers un serveur précis.
 
 ## Fonctionnalités
 
@@ -36,7 +36,7 @@ Sur Linux, le dossier du jeu peut être par exemple :
 L’adresse du serveur est actuellement définie directement dans :
 
 ```text
-src/main/java/com/bala/customenu/mixin/TitleScreenMixin.java
+src/main/java/com/customenu/mixin/TitleScreenMixin.java
 ```
 
 Modifiez ces lignes :
