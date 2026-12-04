@@ -42,7 +42,7 @@ src/main/java/com/customenu/mixin/TitleScreenMixin.java
 Modifiez ces lignes :
 
 ```java
-private static final String SERVER_ADDRESS = "92.222.197.65:25565";
+private static final String SERVER_ADDRESS = "localhost:25565";
 private static final String SERVER_NAME = "Mon serveur";
 ```
 
